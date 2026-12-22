@@ -1,0 +1,23 @@
+name: Engineering task / chore
+description: Bounded engineering work with a verifiable exit condition
+title: "[Task]: "
+labels: ["chore"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+    validations:
+      required: true
+  - type: textarea
+    id: exit
+    attributes:
+      label: Exit condition
+    validations:
+      required: true
