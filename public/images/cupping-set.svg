@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAE7DC"/>
+      <stop offset="1" stop-color="#BAA98E"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="300" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDFBF5"/>
+      <stop offset="1" stop-color="#D7CFBF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#room)" d="M0 0h800v560H0z"/>
+  <path fill="#DBD4C4" d="M0 0h800v38H0z"/>
+  <path fill="#8D795D" d="M445 83h355v14H445zM468 97h14v179h-14zM764 97h14v179h-14z"/>
+  <path fill="#F0EADD" d="M465 101h299v75H465zM465 190h299v74H465z"/>
+  <path fill="#C3B396" d="M490 122h85v9h-85zM490 145h132v8H490zM646 122h91v9h-91zM490 211h103v9H490zM490 235h80v8h-80zM646 211h91v9h-91z"/>
+  <path fill="#9FAE8B" d="M47 75h240v238H47z"/>
+  <path fill="#E7E8D9" d="M58 87h218v215H58z"/>
+  <path fill="#9AAA86" d="M58 224c47-58 83-49 116-94 39 47 69 46 102 14v158H58z"/>
+  <path fill="#6E8969" d="M58 265c43-36 82-20 119-61 39 44 65 40 99 8v90H58z"/>
+  <path fill="#F7F3E9" d="M0 331c120-37 234-57 368-43 165 17 258 31 432 5v267H0z"/>
+  <path fill="url(#cloth)" d="M0 358c167-57 289-40 426-26 125 13 229 24 374-9v237H0z"/>
+  <path fill="#6E4A32" d="M145 355c116-46 324-43 462-4l-12 30c-141-33-305-34-439 7z"/>
+  <path fill="#A9784A" d="M174 344c111-36 292-33 402 1l-6 15c-124-28-269-29-389 4z"/>
+  <path fill="#F8F5EC" d="M198 345c-7-31 8-58 36-63 31-5 48 18 47 52l-2 25h-76zM279 338c-5-34 12-62 41-63 28-1 42 21 41 53l-1 22h-77zM366 337c-5-33 11-59 38-61 28-1 43 19 42 51l-1 23h-76zM451 340c-4-31 12-56 38-57 26-1 39 17 38 47l-1 22h-72z"/>
+  <path fill="#D5D0C5" d="M207 342c-3-22 7-42 25-44 18-2 29 15 28 40l-1 14h-51zM289 338c-2-22 8-41 25-42 18-1 27 15 26 39l-1 14h-49zM376 337c-2-21 8-39 24-40 17-1 27 14 26 37v14h-49zM460 340c-2-20 8-37 23-38 16-1 25 13 24 35v13h-46z"/>
+  <path fill="#9B562E" d="M543 323h38v70h-38z"/>
+  <rect x="549" y="310" width="26" height="17" rx="4" fill="#754328"/>
+  <path fill="#D0AD77" d="M552 314h20v7h-20z"/>
+  <path fill="#FCF7EA" d="M594 357h44v9h-44z"/>
+  <path fill="#B49D7A" d="M0 497c210-40 449-42 800 4v59H0z"/>
+</svg>
