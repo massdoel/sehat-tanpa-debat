@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import QuickBookingForm from "./quick-booking-form";
+import ThemeToggle from "./theme-toggle";
 
 const services = [
   {
@@ -188,7 +189,7 @@ export default function Home() {
   return (
     <main>
       <header className="border-b border-[#f0d7d3] bg-[#fffaf8]">
-        <div className="mx-auto flex h-12 max-w-[1200px] items-center justify-between px-5 md:px-[38px]">
+        <div className="mx-auto flex min-h-16 max-w-[1200px] items-center justify-between gap-4 px-5 py-3 md:px-8">
           <Link href="#hero" className="flex items-center gap-2">
             <BrandMark />
             <span className="flex flex-col leading-tight">
@@ -222,12 +223,15 @@ export default function Home() {
             </Link>
           </nav>
 
-          <Link
-            href="#kontak"
-            className="rounded-md bg-[#850018] px-4 py-2 text-[9px] font-medium text-white transition-colors hover:bg-[#6f0014]"
-          >
-            Jadwalkan Bekam
-          </Link>
+          <div className="flex shrink-0 items-center gap-2">
+            <ThemeToggle />
+            <Link
+              href="#kontak"
+              className="rounded-md bg-[#850018] px-4 py-2 text-[9px] font-medium text-white transition-colors hover:bg-[#6f0014]"
+            >
+              Jadwalkan Bekam
+            </Link>
+          </div>
         </div>
       </header>
 
@@ -514,7 +518,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="grid max-w-[365px] grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {articles.map((article) => (
               <article
                 key={article.title}

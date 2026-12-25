@@ -34,3 +34,97 @@ details > summary::-webkit-details-marker {
   outline: 2px solid #850018;
   outline-offset: 3px;
 }
+
+/* Professional landing page typography scale */
+[class~="text-[7px]"] { font-size: 0.75rem !important; }
+[class~="text-[8px]"] { font-size: 0.8125rem !important; }
+[class~="text-[9px]"] { font-size: 0.875rem !important; }
+[class~="text-[10px]"] { font-size: 0.9375rem !important; }
+[class~="text-[11px]"] { font-size: 1rem !important; }
+[class~="text-[12px]"] { font-size: 1.0625rem !important; }
+[class~="text-[13px]"] { font-size: 1.125rem !important; }
+[class~="text-[15px]"] { font-size: 1.25rem !important; }
+[class~="text-[17px]"] { font-size: 1.5rem !important; }
+[class~="text-[23px]"] { font-size: clamp(1.75rem, 3vw, 2.25rem) !important; }
+[class~="text-[32px]"] { font-size: clamp(2.5rem, 5vw, 3.75rem) !important; }
+[class~="text-[36px]"] { font-size: clamp(2.5rem, 5vw, 3.75rem) !important; }
+
+/* More comfortable reading and consistent section rhythm */
+body {
+  line-height: 1.6;
+}
+
+section {
+  scroll-margin-top: 5rem;
+}
+
+@media (min-width: 768px) {
+  section[id] {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+}
+
+@media (max-width: 639px) {
+  section[id] {
+    scroll-margin-top: 4rem;
+  }
+}
+
+/* Dark theme: preserve the existing maroon brand accents. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #171313;
+  --foreground: #f5e9e6;
+}
+
+html[data-theme="dark"] body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html[data-theme="dark"] [class*="bg-[#fffaf8]"],
+html[data-theme="dark"] [class*="bg-white"],
+html[data-theme="dark"] [class*="bg-[#fff0f0]"],
+html[data-theme="dark"] [class*="bg-[#fff7f4]"] {
+  background-color: #211b1a !important;
+}
+
+html[data-theme="dark"] [class*="bg-[#fdf2ef]"],
+html[data-theme="dark"] [class*="bg-[#f8e9e5]"] {
+  background-color: #2b2220 !important;
+}
+
+html[data-theme="dark"] [class*="text-[#382522]"],
+html[data-theme="dark"] [class*="text-[#35211e]"],
+html[data-theme="dark"] [class*="text-[#5b3933]"],
+html[data-theme="dark"] [class*="text-[#745e58]"],
+html[data-theme="dark"] [class*="text-[#76635e]"] {
+  color: #f0dfda !important;
+}
+
+html[data-theme="dark"] [class*="border-[#f0d7d3]"],
+html[data-theme="dark"] [class*="border-[#e8cbc5]"],
+html[data-theme="dark"] [class*="border-[#ead5cf]"] {
+  border-color: #493633 !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
+  background-color: #211b1a;
+  color: #f5e9e6;
+  border-color: #59413c;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #b9a6a0;
+}
+
+html[data-theme="dark"] button[aria-pressed] {
+  background-color: #2b2220;
+  color: #f5e9e6;
+  border-color: #59413c;
+}
+
