@@ -17,7 +17,7 @@ export default function QuickBookingForm() {
       `Keluhan utama: ${formData.get("complaint") || "-"}`,
     ].join("\n");
 
-    window.location.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
   }
 
   return (
