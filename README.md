@@ -20,6 +20,14 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Site pages
+
+- `/` — Sehat Tanpa Debat landing page.
+- `/layanan/{slug}` — detail satu dari sembilan layanan, termasuk tahapan, keluhan yang dapat dikonsultasikan, durasi, biaya, dan pilihan terapis.
+- `/artikel` — health article detail, related articles, and the education library.
+- `/artikel/{slug}` — one of the eight individual health articles.
+- `/jadwalkan-bekam` — appointment scheduling.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
