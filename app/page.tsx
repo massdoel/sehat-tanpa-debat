@@ -1,79 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import { healthArticles } from "./articles";
 import QuickBookingForm from "./quick-booking-form";
+import { services } from "./services";
 import ThemeToggle from "./theme-toggle";
-
-const services = [
-  {
-    category: "Layanan Klinik",
-    title: "Bekam Sunnah",
-    duration: "1 Jam",
-    description:
-      "Terapi bekam pada titik-titik sunnah nabawi dengan prosedur steril sekali pakai untuk menjaga kebugaran tubuh dan melancarkan peredaran darah.",
-    note: "Durasi 1 Jam",
-  },
-  {
-    category: "Metode Utama",
-    title: "Bekam TIKSAR",
-    duration: "1,5 - 2 Jam",
-    description:
-      "Terapi bekam berbasis Titik Keluhan dan Sadar Rasa secara menyeluruh untuk meredakan pegal menahun, ketegangan bahu-leher, dan keluhan spesifik.",
-    note: "Durasi 1,5 - 2 Jam",
-  },
-  {
-    category: "Kunjungan Rumah",
-    title: "Bekam Sunnah Homecare",
-    duration: "Homecare",
-    description:
-      "Terapis pria maupun wanita bersertifikat datang langsung ke rumah Anda membawa koper standar alat bekam yang rapi dan tersegel steril.",
-    note: "Sesuai Gender",
-  },
-  {
-    category: "Kunjungan Rumah",
-    title: "Bekam TIKSAR Homecare",
-    duration: "Homecare",
-    description:
-      "Penanganan lengkap metode TIKSAR berbasis titik keluhan dan sadar rasa langsung di kediaman Anda dengan durasi terapi yang leluasa.",
-    note: "Durasi 1,5 - 2 Jam",
-  },
-  {
-    category: "Pendampingan",
-    title: "Konsultasi",
-    duration: "30 - 45 Menit",
-    description:
-      "Sesi tanya jawab dan pemetaan keluhan kesehatan secara tenang untuk menentukan jenis terapi yang paling sesuai dan aman bagi kondisi Anda.",
-    note: "Privat & Terarah",
-  },
-  {
-    category: "Terapi Punggung",
-    title: "Totok Punggung",
-    duration: "45 - 60 Menit",
-    description:
-      "Penekanan titik-titik saraf di sepanjang area punggung secara terukur untuk mengurai sumbatan otot, melancarkan peredaran darah, dan meredakan ketegangan tanpa jarum.",
-    note: "Tanpa Jarum",
-  },
-];
-
-const articles = [
-  {
-    date: "18 Des 2026",
-    title: "Mengenal Metode TIKSAR: Titik Keluhan & Sadar Rasa",
-    summary:
-      "Bagaimana membaca sinyal rasa nyeri tubuh membantu terapis menentukan titik bekam secara tepat tanpa prosedur yang berlebihan.",
-  },
-  {
-    date: "11 Des 2026",
-    title: "Mengenali ‘Alarm’ Tubuh & Persiapan Sebelum Bekam",
-    summary:
-      "Panduan mengenali sinyal kelelahan tubuh, minum air hangat, jeda makan sebelum terapi, serta pemulihan setelah sesi selesai.",
-  },
-  {
-    date: "04 Des 2026",
-    title: "Standar Koper, Sterilisasi Alat & Adab Pelayanan",
-    summary:
-      "Mengapa koper standar, jarum sekali pakai, dan desinfeksi koper menjadi syarat utama terapi yang aman.",
-  },
-];
 
 const gallery = [
   {
@@ -215,7 +145,7 @@ export default function Home() {
             <Link className="hover:text-[#850018]" href="#layanan">
               Layanan
             </Link>
-            <Link className="hover:text-[#850018]" href="#artikel">
+            <Link className="hover:text-[#850018]" href="/artikel">
               Artikel
             </Link>
             <Link className="hover:text-[#850018]" href="#kontak">
@@ -226,7 +156,7 @@ export default function Home() {
           <div className="flex shrink-0 items-center gap-2">
             <ThemeToggle />
             <Link
-              href="#kontak"
+              href="/jadwalkan-bekam"
               className="rounded-md bg-[#850018] px-4 py-2 text-[9px] font-medium text-white transition-colors hover:bg-[#6f0014]"
             >
               Jadwalkan Bekam
@@ -255,7 +185,7 @@ export default function Home() {
           </p>
           <div className="mt-4 flex items-center justify-center gap-2.5">
             <Link
-              href="#kontak"
+              href="/jadwalkan-bekam"
               className="rounded-md bg-[#850018] px-4 py-2.5 text-[9px] font-medium text-white transition-colors hover:bg-[#6f0014]"
             >
               Jadwalkan Bekam
@@ -361,7 +291,7 @@ export default function Home() {
               </p>
             </div>
             <Link
-              href="#kontak"
+              href="/jadwalkan-bekam"
               className="mb-1 hidden shrink-0 rounded-md bg-[#850018] px-4 py-2.5 text-[9px] font-medium text-white transition-colors hover:bg-[#6f0014] sm:inline-flex"
             >
               Jadwalkan Bekam
@@ -393,7 +323,7 @@ export default function Home() {
                     {service.note}
                   </span>
                   <Link
-                    href="#kontak"
+                    href={`/layanan/${service.slug}`}
                     className="text-[8px] font-medium text-[#850018] hover:underline"
                   >
                     Detail Layanan <span aria-hidden="true">→</span>
@@ -511,7 +441,7 @@ export default function Home() {
               </p>
             </div>
             <Link
-              href="#galeri"
+              href="/artikel#pustaka"
               className="mb-1 shrink-0 text-[8px] font-medium text-[#850018] hover:underline"
             >
               Lihat Semua 8 Artikel <span aria-hidden="true">→</span>
@@ -519,7 +449,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {articles.map((article) => (
+            {healthArticles.slice(0, 3).map((article) => (
               <article
                 key={article.title}
                 className="rounded-lg border border-[#edc9c4] bg-[#fffaf8] p-3"
@@ -534,7 +464,7 @@ export default function Home() {
                   {article.summary}
                 </p>
                 <Link
-                  href="#galeri"
+                  href={`/artikel/${article.slug}`}
                   className="mt-2.5 inline-block text-[8px] font-medium text-[#850018] hover:underline"
                 >
                   Baca Ringkasan <span aria-hidden="true">→</span>
@@ -751,7 +681,7 @@ export default function Home() {
               <ul className="space-y-1 text-[8px] text-[#d4bfba]">
                 <li><Link href="#hero" className="hover:text-white">Beranda</Link></li>
                 <li><Link href="#tentang-kami" className="hover:text-white">Tentang Kami</Link></li>
-                <li><Link href="#artikel" className="hover:text-white">Artikel</Link></li>
+                <li><Link href="/artikel" className="hover:text-white">Artikel</Link></li>
                 <li><Link href="#testimoni" className="hover:text-white">Testimoni</Link></li>
                 <li><Link href="#kontak" className="hover:text-white">Kontak Kami</Link></li>
               </ul>
